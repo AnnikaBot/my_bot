@@ -6,7 +6,7 @@ TOKEN = 919052137
 bot = telebot.TeleBot(TOKEN)
 
 # یوزەرنەیمی کەناڵەکەی خۆت لێرە دابنە
-CHANNEL_USERNAME = '@me_la4a
+CHANNEL_USERNAME = '@me_la4a'
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
