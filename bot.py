@@ -1,7 +1,7 @@
 import os
 from telebot import TeleBot, types
 
-TOKEN = os.environ.get('BOT_TOKEN')
+TOKEN = os.environ.get("BOT_TOKEN")
 bot = TeleBot(TOKEN)
 
  group_channels = {}
